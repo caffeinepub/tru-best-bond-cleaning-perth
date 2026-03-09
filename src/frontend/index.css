@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Deep navy blue primary */
+    --primary: 28 0.07 238;
+    --primary-foreground: 99 0 0;
+
+    /* Bright teal/green accent */
+    --accent: 72 0.19 148;
+    --accent-foreground: 99 0 0;
+
+    /* Backgrounds */
+    --background: 99 0 0;
+    --foreground: 15 0.02 238;
+
+    --card: 97 0.005 238;
+    --card-foreground: 15 0.02 238;
+
+    --popover: 99 0 0;
+    --popover-foreground: 15 0.02 238;
+
+    --secondary: 93 0.015 238;
+    --secondary-foreground: 28 0.07 238;
+
+    --muted: 93 0.01 238;
+    --muted-foreground: 50 0.04 238;
+
+    --destructive: 55 0.22 27;
+    --destructive-foreground: 99 0 0;
+
+    --border: 88 0.02 238;
+    --input: 88 0.02 238;
+    --ring: 28 0.07 238;
+
+    --radius: 0.5rem;
+
+    --chart-1: 72 0.19 148;
+    --chart-2: 28 0.07 238;
+    --chart-3: 65 0.15 200;
+    --chart-4: 80 0.12 100;
+    --chart-5: 60 0.18 30;
+
+    --sidebar: 99 0 0;
+    --sidebar-foreground: 15 0.02 238;
+    --sidebar-primary: 28 0.07 238;
+    --sidebar-primary-foreground: 99 0 0;
+    --sidebar-accent: 93 0.015 238;
+    --sidebar-accent-foreground: 28 0.07 238;
+    --sidebar-border: 88 0.02 238;
+    --sidebar-ring: 28 0.07 238;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Georgia', serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Georgia', serif;
+    font-weight: 700;
+  }
+  p, li, span, a, button, input, textarea, select, label {
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero overlay */
+.hero-overlay {
+  background: linear-gradient(135deg, oklch(28 0.07 238 / 0.85) 0%, oklch(28 0.07 238 / 0.6) 100%);
+}
+
+/* Service card hover */
+.service-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px oklch(28 0.07 238 / 0.15);
+}
+
+/* Green CTA button */
+.btn-green {
+  background-color: oklch(72 0.19 148);
+  color: white;
+  font-family: system-ui, sans-serif;
+  font-weight: 600;
+}
+.btn-green:hover {
+  background-color: oklch(65 0.19 148);
+}
+
+/* WhatsApp green */
+.whatsapp-btn {
+  background-color: #25d366;
+}
+.whatsapp-btn:hover {
+  background-color: #20b859;
+}
+
+/* Section spacing */
+.section-py {
+  @apply py-16 md:py-24;
+}
